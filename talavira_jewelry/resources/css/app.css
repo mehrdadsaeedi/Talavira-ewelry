@@ -1,0 +1,149 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap');
+
+/* Custom CSS */
+:root {
+    --color-gold: #d4af37;
+    --color-gold-light: #f9e8b3;
+    --color-gold-dark: #b08d1f;
+    --color-black: #111111;
+    --color-white: #ffffff;
+    --color-gray: #777777;
+    --color-bg: #fdfbf7;
+    --color-hover: #e5c85f;
+    --color-border: #e6d9b0;
+}
+
+body {
+    background-color: var(--color-bg);
+    font-family: 'Tajawal', sans-serif;
+    direction: rtl;
+}
+
+.navbar {
+    background-color: var(--color-gold);
+}
+
+.navbar-brand {
+    color: var(--color-white) !important;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: var(--color-white) !important;
+}
+
+.btn-gold {
+    background-color: var(--color-gold);
+    color: var(--color-white);
+    border: none;
+    padding: 8px 20px;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+.btn-gold:hover {
+    background-color: var(--color-gold-dark);
+    color: var(--color-white);
+}
+
+.btn-outline-gold {
+    background-color: transparent;
+    color: var(--color-gold);
+    border: 1px solid var(--color-gold);
+    padding: 8px 20px;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+.btn-outline-gold:hover {
+    background-color: var(--color-gold);
+    color: var(--color-white);
+}
+
+.product-card {
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    transition: all 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.product-img {
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.product-price {
+    font-weight: bold;
+    color: var(--color-gold-dark);
+}
+
+.footer {
+    background-color: var(--color-gold);
+    color: var(--color-white);
+    padding: 40px 0;
+    margin-top: 50px;
+}
+
+.footer h4 {
+    color: var(--color-white);
+    margin-bottom: 20px;
+}
+
+.footer a {
+    color: var(--color-white);
+}
+
+.footer a:hover {
+    color: var(--color-gold-light);
+}
+
+.social-links a {
+    display: inline-block;
+    width: 36px;
+    height: 36px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    text-align: center;
+    line-height: 36px;
+    margin-left: 8px;
+    transition: all 0.3s;
+}
+
+.social-links a:hover {
+    background-color: var(--color-gold-light);
+    transform: translateY(-3px);
+}
+
+.alert {
+    border-radius: 0;
+}
+
+.section-title {
+    position: relative;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+}
+
+.section-title:after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 80px;
+    height: 3px;
+    background: var(--color-gold-dark);
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    padding: 20px;
+}
